@@ -1,0 +1,68 @@
+
+
+<html>
+<head>
+    <title>AgriNova</title>
+</head>
+<body>
+
+<head>
+    <title>Sign In</title>
+    <meta name="339214670935-toutpvdni3q99kh2irk10gdcedvjv5kd.apps.googleusercontent.com" content="YOUR_CLIENT_ID.apps.googleusercontent.com">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+    
+    <center>
+        <img src="img.1.jpeg" width=160 height="100">
+        <font size="5" color="black"><br><br><br>
+        SIGN IN
+        </font>
+        <hr size="3" color="black" width="400">
+    </center>
+    
+    <form name="f1">
+        <table align="center">
+            <tr>
+                <td><label for="uname">UserName</label><br></td>
+                <td><input type="text" name="uname" size="20" maxlength="6"></td>
+            </tr>
+
+            <tr>  
+                <td><label for="pwd">Password</label></td><br>
+                <td><input type="password" name="pwd"></td><br>
+            </tr>
+    
+              <tr>
+                <td colspan="2" align="center"><br><br><br>
+                    <input type="reset" name="b2" value="Clear">
+                     <input type="submit" value="confirm">
+                   
+                </td>
+            </tr>
+            <div id="g_id_onload"
+         data-client_id="39214670935-toutpvdni3q99kh2irk10gdcedvjv5kd.apps.googleusercontent.com"
+         data-callback="handleCredentialResponse">
+    </div>
+
+    <div class="g_id_signin" 
+         data-type="standard"
+         data-shape="rectangular"
+         data-theme="outline"
+         data-text="sign_in_with"
+         data-size="large">
+    </div>
+    <script>
+        function handleCredentialResponse(response) {
+            console.log("Google ID Token: " + response.credential);
+            alert("Signed in successfully with Google!");
+            // Normally you would send response.credential to your server here
+        }
+    </script>
+
+        </table>
+    </form>
+
+
+</body>
+</html>
+            
